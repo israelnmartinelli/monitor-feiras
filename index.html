@@ -225,62 +225,20 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;f
 const EVENTOS = [
   {
     "id": 1,
-    "nome": "Alacero Summit 2026",
-    "setor": "sid",
-    "inicio": "2026-11-10",
-    "fim": "2026-11-11",
-    "local": "Hotel Camino Real Polanco — Cidade do México, México",
-    "link": "https://summit.alacero.org/en.html",
-    "urgencia": "urgente",
-    "publico_estimado": "A consultar",
-    "custo_participacao": "A consultar (ver summit.alacero.org/tickets-en)",
-    "custo_exposicao": "A consultar",
-    "descricao": "Cúpula anual da Associação Latino-Americana do Aço — principal fórum de líderes siderúrgicos da região. Dia de comitês em 09/11 e visitas técnicas opcionais em 12/11."
-  },
-  {
-    "id": 2,
-    "nome": "Minexcellence 2026 — 11ª Conferência Internacional de Excelência Operacional em Mineração (Gecamin)",
-    "setor": "min",
-    "inicio": "2026-11-24",
-    "fim": "2026-11-26",
-    "local": "Sheraton Santiago Hotel & Convention Center — Santiago, Chile",
-    "link": "https://gecamin.com/minexcellence/index.php",
-    "urgencia": "urgente",
-    "publico_estimado": "A consultar",
-    "custo_participacao": "US$ 1.290 (geral) · US$ 1.100 (autor) · US$ 1.160 (comitê) — inclui IVA; early bird -20% até 24/09/2026 (já encerrado)",
-    "custo_exposicao": "A consultar",
-    "descricao": "Excelência operacional e confiabilidade — pauta adjacente a contratos de manutenção industrial."
-  },
-  {
-    "id": 3,
-    "nome": "Gerdau Investor Day 2026",
-    "setor": "sid",
-    "inicio": "2026-12-04",
-    "fim": "2026-12-04",
-    "local": "São Paulo/SP",
-    "link": "https://ri.gerdau.com/en/ir-services/events-calendar/",
-    "urgencia": "breve",
-    "publico_estimado": "Investidores e analistas (local e horário a divulgar)",
-    "custo_participacao": "A consultar (RI Gerdau)",
-    "custo_exposicao": "Não se aplica",
-    "descricao": "Evento de RI da Gerdau, não é feira: fonte de inteligência sobre capex, paradas e projetos de usinas para 2027. Data de ciclo anterior NÃO reconfirmada nesta varredura (busca sem resultado) — reconfirmar em ri.gerdau.com."
-  },
-  {
-    "id": 4,
     "nome": "AME Roundup 2027",
     "setor": "min",
     "inicio": "2027-01-25",
     "fim": "2027-01-28",
     "local": "Vancouver Convention Centre — Vancouver, BC, Canadá",
     "link": "https://amebc.ca/roundup/",
-    "urgencia": "normal",
+    "urgencia": "breve",
     "publico_estimado": "A consultar",
     "custo_participacao": "A consultar",
     "custo_exposicao": "A consultar",
     "descricao": "Principal evento de exploração mineral da costa oeste canadense."
   },
   {
-    "id": 5,
+    "id": 2,
     "nome": "MINEXCHANGE 2027 — SME Annual Conference & Expo",
     "setor": "min",
     "inicio": "2027-02-28",
@@ -288,13 +246,27 @@ const EVENTOS = [
     "local": "Colorado Convention Center — Denver, Colorado, EUA",
     "link": "https://smeannualconference.org/",
     "urgencia": "normal",
-    "publico_estimado": "+14.000 participantes",
+    "publico_estimado": "+14.000 participantes (est., edições anteriores)",
     "custo_participacao": "A consultar",
     "custo_exposicao": "A consultar",
     "descricao": "Maior conferência anual da Society for Mining, Metallurgy & Exploration."
   },
   {
-    "id": 6,
+    "nome": "Argus Rare Earths & Critical Minerals Conference 2027",
+    "setor": "ter",
+    "inicio": "2027-03-02",
+    "fim": "2027-03-03",
+    "local": "Washington, DC, EUA",
+    "link": "https://www.argusmedia.com/en/events/conferences/rare-earths-and-critical-minerals-conference",
+    "publico_estimado": "A consultar",
+    "custo_participacao": "A consultar (desconto super early bird de US$ 400)",
+    "custo_exposicao": "A consultar",
+    "descricao": "Conferência dedicada a terras raras e minerais críticos. Venue não confirmado.",
+    "id": 3,
+    "urgencia": "normal"
+  },
+  {
+    "id": 4,
     "nome": "PDAC 2027 Convention",
     "setor": "min",
     "inicio": "2027-03-07",
@@ -303,12 +275,12 @@ const EVENTOS = [
     "link": "https://pdac.ca/convention-2027",
     "urgencia": "normal",
     "publico_estimado": "+32.000 participantes de 140+ países",
-    "custo_participacao": "A consultar (tarifa early bird até 12/02/2027)",
-    "custo_exposicao": "A consultar",
+    "custo_participacao": "CAD 349 (sócio) / CAD 649 (não-sócio) — All Access 4 dias, early bird até 12/02/2027; regular CAD 539 / 849 (impostos incl.)",
+    "custo_exposicao": "Esgotado (somente lista de espera)",
     "descricao": "Maior evento de exploração mineral do mundo. Inscrição regular abre em 06/02/2027; credenciamento no local a partir de 05/03/2027."
   },
   {
-    "id": 7,
+    "id": 5,
     "nome": "DIVERSIBRAM 2027 (IBRAM)",
     "setor": "min",
     "inicio": "2027-04-07",
@@ -322,21 +294,35 @@ const EVENTOS = [
     "descricao": "Evento do IBRAM sobre diversidade e inclusão na mineração — adjacente ao setor, relevante para inteligência de mercado. Data do calendário oficial IBRAM 2027."
   },
   {
-    "id": 8,
+    "nome": "AMPP Annual Conference + Expo 2027 (antigo CORROSION)",
+    "setor": "pin",
+    "inicio": "2027-04-11",
+    "fim": "2027-04-15",
+    "local": "Greater Columbus Convention Center — Columbus, Ohio, EUA",
+    "link": "https://ace.ampp.org/",
+    "publico_estimado": "Milhares de profissionais (sem número oficial)",
+    "custo_participacao": "A consultar",
+    "custo_exposicao": "A consultar",
+    "descricao": "Principal evento de proteção anticorrosiva e revestimentos industriais dos EUA (AMPP, fusão NACE+SSPC).",
+    "id": 6,
+    "urgencia": "normal"
+  },
+  {
+    "id": 7,
     "nome": "Expomin 2027",
     "setor": "min",
     "inicio": "2027-04-20",
     "fim": "2027-04-24",
     "local": "Espacio Riesco — Santiago, Chile",
-    "link": "https://www.expomin.cl/",
+    "link": "https://www.expomin.cl/en/",
     "urgencia": "normal",
-    "publico_estimado": "A consultar",
+    "publico_estimado": "83.498 visitantes em 2025 (edição anterior, est.)",
     "custo_participacao": "A consultar",
     "custo_exposicao": "A consultar — contato pelo organizador FISA S.A.",
     "descricao": "19ª edição da maior feira de mineração do Chile (data confirmada em 20–24/04/2027 por Guía Minera)."
   },
   {
-    "id": 9,
+    "id": 8,
     "nome": "TAPPICon 2027",
     "setor": "pap",
     "inicio": "2027-04-24",
@@ -350,7 +336,7 @@ const EVENTOS = [
     "descricao": "Conferência técnica anual da TAPPI (papel, celulose e produtos florestais). Submissão de resumos encerrou em 02/10/2026. Novo no calendário."
   },
   {
-    "id": 10,
+    "id": 9,
     "nome": "CIM CONNECT 2027 (com APCOM 2027)",
     "setor": "min",
     "inicio": "2027-05-02",
@@ -364,7 +350,7 @@ const EVENTOS = [
     "descricao": "Convenção anual do Canadian Institute of Mining; edição 2027 sedia o simpósio APCOM."
   },
   {
-    "id": 11,
+    "id": 10,
     "nome": "AISTech 2027 — The Iron & Steel Technology Conference and Exposition",
     "setor": "sid",
     "inicio": "2027-05-03",
@@ -372,10 +358,24 @@ const EVENTOS = [
     "local": "Music City Center — Nashville, Tennessee, EUA",
     "link": "https://www.aist.org/conferences-expositions/aistech/home",
     "urgencia": "normal",
+    "publico_estimado": "8.000+ profissionais (genérico do evento)",
+    "custo_participacao": "A consultar",
+    "custo_exposicao": "US$ 34/pé² (100 pé² = US$ 3.400) — prospecto 2027",
+    "descricao": "Maior conferência anual de tecnologia siderúrgica da América do Norte (datas 3–5/05/2027 confirmadas no Call for Papers). Colisão de datas com o CIM Connect 2027."
+  },
+  {
+    "nome": "Sustainable Mining 2027 — 10º Congresso (Gecamin)",
+    "setor": "min",
+    "inicio": "2027-05-05",
+    "fim": "2027-05-07",
+    "local": "Santiago, Chile",
+    "link": "https://gecamin.com",
     "publico_estimado": "A consultar",
     "custo_participacao": "A consultar",
     "custo_exposicao": "A consultar",
-    "descricao": "Maior conferência anual de tecnologia siderúrgica da América do Norte (datas 3–5/05/2027 confirmadas no Call for Papers). Colisão de datas com o CIM Connect 2027."
+    "descricao": "Congresso Gecamin de mineração sustentável.",
+    "id": 11,
+    "urgencia": "normal"
   },
   {
     "id": 12,
@@ -456,8 +456,8 @@ const EVENTOS = [
     "local": "Sheraton Santiago Hotel & Convention Center — Santiago, Chile",
     "link": "https://gecamin.com/procemin.geomet/",
     "urgencia": "normal",
-    "publico_estimado": "700+ profissionais",
-    "custo_participacao": "A consultar",
+    "publico_estimado": "770 participantes na edição 2026 (est.)",
+    "custo_participacao": "US$ 970 (early bird até 31/01/2027) · regular: US$ 1.490 geral / US$ 1.270 autor / US$ 1.340 comitê",
     "custo_exposicao": "A consultar",
     "descricao": "Processamento mineral e geometalurgia."
   },
@@ -499,7 +499,7 @@ const EVENTOS = [
     "link": "https://perumin.com/perumin38/",
     "urgencia": "normal",
     "publico_estimado": "60.000+ visitantes; 950+ estandes",
-    "custo_participacao": "A consultar",
+    "custo_participacao": "A partir de US$ 200 (pré-venda docentes/estudantes até 26/05/2027); demais tarifas não divulgadas",
     "custo_exposicao": "A consultar",
     "descricao": "Bienal, organizada pelo IIMP. Colide com EXPOSIBRAM 2027."
   },
@@ -515,10 +515,24 @@ const EVENTOS = [
     "publico_estimado": "~13.000 visitantes; ~240 expositores (edições anteriores)",
     "custo_participacao": "A consultar",
     "custo_exposicao": "A consultar",
-    "descricao": "Evento bienal. Principal encontro da cadeia de tintas e revestimentos da América Latina."
+    "descricao": "Evento bienal. Principal encontro da cadeia de tintas e revestimentos da América Latina. Datas 28–30/09/2027 vêm de agregador (showsbee) — reconfirmar no site oficial."
   },
   {
+    "nome": "Alacero Summit 2027",
+    "setor": "sid",
+    "inicio": "2027-10-06",
+    "fim": "2027-10-07",
+    "local": "Rio de Janeiro/RJ",
+    "link": "https://summit.alacero.org/en.html",
+    "publico_estimado": "A consultar",
+    "custo_participacao": "A consultar",
+    "custo_exposicao": "A consultar",
+    "descricao": "Cúpula anual da Associação Latino-Americana do Aço, desta vez no Brasil (página 'Save the date').",
     "id": 22,
+    "urgencia": "normal"
+  },
+  {
+    "id": 23,
     "nome": "M&T Expo 2027",
     "setor": "min",
     "inicio": "2027-11-16",
@@ -532,7 +546,7 @@ const EVENTOS = [
     "descricao": "Maior feira de equipamentos para construção e mineração da América Latina. Messe München + Sobratema."
   }
 ];
-const DATA_GERACAO = "02/11/2026";
+const DATA_GERACAO = "07/12/2026";
 
 /* ─── MAPA DE SETORES ──────────────────────── */
 const S = {
